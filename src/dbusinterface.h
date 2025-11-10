@@ -86,6 +86,8 @@ public Q_SLOTS: // METHODS
     QVariantMap getWindowInfo(const QString &uuid);
 
     Q_NOREPLY void showDesktop(bool show);
+    Q_NOREPLY void peekWindow(const QString &uuid);
+    Q_NOREPLY void endPeek();
 
 Q_SIGNALS:
     void showingDesktopChanged(bool showing);

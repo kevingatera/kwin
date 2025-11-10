@@ -84,6 +84,7 @@ class LidSwitchTracker;
 class DpmsInputEventFilter;
 class OrientationSensor;
 class BrightnessDevice;
+class PeekController;
 
 class KWIN_EXPORT Workspace : public QObject
 {
@@ -326,6 +327,11 @@ public:
     QString outputLayoutId() const;
     QList<Output *> outputs() const;
     Output *outputAt(const QPointF &pos) const;
+
+    PeekController *peekController() const
+    {
+        return m_peekController.get();
+    }
 
     /**
      * Set "Show Desktop" status
@@ -713,6 +719,7 @@ private:
     std::unique_ptr<Decoration::DecorationBridge> m_decorationBridge;
     std::unique_ptr<Outline> m_outline;
     std::unique_ptr<Placement> m_placement;
+    std::unique_ptr<PeekController> m_peekController;
     std::unique_ptr<RuleBook> m_rulebook;
     std::unique_ptr<ScreenEdges> m_screenEdges;
 #if KWIN_BUILD_TABBOX

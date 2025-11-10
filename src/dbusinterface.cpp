@@ -217,6 +217,20 @@ void DBusInterface::showDesktop(bool show)
     }
 }
 
+void DBusInterface::peekWindow(const QString &uuid)
+{
+    if (auto controller = workspace()->peekController()) {
+        controller->peek(workspace()->findWindow(QUuid::fromString(uuid)));
+    }
+}
+
+void DBusInterface::endPeek()
+{
+    if (auto controller = workspace()->peekController()) {
+        controller->clear();
+    }
+}
+
 void DBusInterface::onShowingDesktopChanged(bool show, bool /*animated*/)
 {
     Q_EMIT showingDesktopChanged(show);

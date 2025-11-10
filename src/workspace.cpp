@@ -48,6 +48,7 @@
 #include "main.h"
 #include "opengl/eglcontext.h"
 #include "outputconfigurationstore.h"
+#include "peekcontroller.h"
 #include "placeholderinputeventfilter.h"
 #include "placeholderoutput.h"
 #include "placementtracker.h"
@@ -163,6 +164,7 @@ Workspace::Workspace()
     connect(this, &Workspace::configChanged, m_decorationBridge.get(), &Decoration::DecorationBridge::reconfigure);
 
     new DBusInterface(this);
+    m_peekController = std::make_unique<PeekController>(this);
     m_outline = std::make_unique<Outline>();
 
     initShortcuts();
@@ -1061,6 +1063,11 @@ Output *Workspace::outputAt(const QPointF &pos) const
         }
     }
     return bestOutput;
+}
+
+PeekController *Workspace::peekController() const
+{
+    return m_peekController.get();
 }
 
 Output *Workspace::findOutput(const QString &name) const

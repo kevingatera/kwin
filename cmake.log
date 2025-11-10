@@ -1,0 +1,150 @@
+-- Found Wayland: /usr/lib64/libwayland-client.so;/usr/lib64/libwayland-server.so;/usr/lib64/libwayland-cursor.so;/usr/lib64/libwayland-egl.so (found suitable version "1.24.0", minimum required is "1.15")
+-- Found KF6: success (found suitable version "6.17.0", minimum required is "6.17.0") found components: Auth ColorScheme Config CoreAddons Crash DBusAddons GlobalAccel GuiAddons I18n IdleTime Package Service Svg WidgetsAddons WindowSystem
+-- Found KF6: success (found suitable version "6.17.0", minimum required is "6.17.0") found components: Declarative KCMUtils NewStuff Service XmlGui
+-- Found KF6: success (found suitable version "6.17.0", minimum required is "6.17.0") found components: WidgetsAddons
+-- Could NOT find Aurorae (missing: Aurorae_DIR)
+-- Found Wayland: /usr/lib64/libwayland-client.so;/usr/lib64/libwayland-server.so;/usr/lib64/libwayland-cursor.so;/usr/lib64/libwayland-egl.so (found suitable version "1.24.0", minimum required is "1.24")
+-- Warning: Property URL already set to "https://wayland.freedesktop.org/", overriding it with "https://gitlab.freedesktop.org/wayland/wayland-protocols/"
+-- Warning: Property DESCRIPTION for package UDev already set to "API for enumerating and introspecting local devices (part of systemd)", overriding it with "Linux device library."
+-- Found KF6: success (found suitable version "6.17.0", minimum required is "6.17.0") found components: Notifications
+-- The following features have been enabled:
+
+ * PlasmaActivities (required version >= 6.4.4), Enable building of KWin with kactivities support
+   Enable building of KWin with kactivities support
+ * KF6DocTools (required version >= 6.17.0), Enable building documentation
+   Enable building documentation
+ * XKBX11, Required for handling keyboard events in X11 backend
+ * Libxcvt, Required for generating modes in the drm backend
+ * XInput, Required for poll-free mouse cursor updates
+ * libsystemd, Required for setting up the service watchdog
+ * libdisplayinfo, EDID and DisplayID library: https://gitlab.freedesktop.org/emersion/libdisplay-info
+ * PipeWire, Required for Wayland screencasting
+ * SCHED_RESET_ON_FORK, Required for running kwin_wayland with real-time scheduling
+ * Python3, Required to strip effects metadata
+
+-- The following RUNTIME packages have been found:
+
+ * KF6Kirigami (required version >= 6.17.0), A QtQuick based components set
+   Required at runtime for several QML effects
+ * Plasma (required version >= 6.4.4), A QtQuick based components set
+   Required at runtime for several QML effects
+ * Breeze (required version >= 6.4.4)
+   For setting the default window decoration plugin
+ * Xwayland (required version >= 23.1.0), Xwayland X server, <https://x.org>
+   Needed for running kwin_wayland
+ * hwdata, <https://github.com/vcrhonek/hwdata>
+   Runtime-only dependency needed for mapping monitor hardware vendor IDs to full names
+ * QtQuick-QMLModule, QML module 'QtQuick' is a runtime dependency.
+ * QtQuick.Controls-QMLModule, QML module 'QtQuick.Controls' is a runtime dependency.
+ * QtQuick.Layouts-QMLModule, QML module 'QtQuick.Layouts' is a runtime dependency.
+ * QtQuick.Window-QMLModule, QML module 'QtQuick.Window' is a runtime dependency.
+ * org.kde.kquickcontrolsaddons-QMLModule, QML module 'org.kde.kquickcontrolsaddons' is a runtime dependency.
+ * org.kde.plasma.core-QMLModule, QML module 'org.kde.plasma.core' is a runtime dependency.
+ * org.kde.plasma.components-QMLModule, QML module 'org.kde.plasma.components' is a runtime dependency.
+
+-- The following OPTIONAL packages have been found:
+
+ * Qt6Core5Compat (required version >= 6.9.0)
+ * OpenGL
+ * Qt6UiTools (required version >= 6.9.0)
+ * Qt6WaylandScannerTools (required version >= 6.9.2)
+ * Qt6WaylandClient (required version >= 6.9.0)
+ * Qt6Sensors (required version >= 6.9.0)
+ * Qt6Svg (required version >= 6.9.0)
+ * KPipeWire
+ * Qt6QuickTools (required version >= 6.9.2)
+ * Qt6Quick (required version >= 6.7.0)
+ * Qt6Core (required version >= 6.8.0)
+ * PlasmaActivities (required version >= 6.4.4), Enable building of KWin with kactivities support
+   Enable building of KWin with kactivities support
+ * KF6DocTools (required version >= 6.17.0), Enable building documentation
+   Enable building documentation
+ * Qt6Concurrent (required version >= 6.7.0)
+ * Qt6QmlTools (required version >= 6.9.2)
+ * Qt6Qml
+ * WrapVulkanHeaders
+ * X11_XCB, A compatibility library for code that translates Xlib API calls into XCB calls, <https://xorg.freedesktop.org/>
+   Required for building X11 windowed backend of kwin_wayland
+ * Libeis-1.0 (required version >= 1.4)
+   Required for emulated input handling.
+ * QAccessibilityClient6, KDE client-side accessibility library, <https://commits.kde.org/libqaccessibilityclient>
+   Required to enable accessibility features
+ * Qt6DBusTools (required version >= 6.9.2)
+ * Python3, Required to strip effects metadata
+
+-- The following REQUIRED packages have been found:
+
+ * ECM (required version >= 6.17.0)
+ * KF6Auth (required version >= 6.17.0)
+ * KF6Config (required version >= 6.17.0)
+ * KF6CoreAddons (required version >= 6.17.0)
+ * KF6Crash (required version >= 6.17.0)
+ * KF6DBusAddons (required version >= 6.17.0)
+ * KF6GlobalAccel (required version >= 6.17.0)
+ * Gettext
+ * KF6I18n (required version >= 6.17.0)
+ * KF6IdleTime (required version >= 6.17.0)
+ * KF6Svg (required version >= 6.17.0)
+ * KF6Declarative (required version >= 6.17.0)
+ * KF6ColorScheme (required version >= 6.17.0)
+ * KF6KCMUtils (required version >= 6.17.0)
+ * KF6NewStuff (required version >= 6.17.0)
+ * KF6Service (required version >= 6.17.0)
+ * KF6GuiAddons (required version >= 6.17.0)
+ * KF6XmlGui (required version >= 6.17.0)
+ * KF6WidgetsAddons (required version >= 6.17.0)
+ * KNightTime (required version >= 6.4.4)
+   Needed for Night Light
+ * Threads
+   Needed for VirtualTerminal support in KWin Wayland
+ * KWayland (required version >= 6.4.4)
+   Required to build wayland platform plugin and tests
+ * KF6Package
+ * KF6WindowSystem
+ * KDecoration3 (required version >= 6.4.4)
+ * EGL, A platform-agnostic mechanism for creating rendering surfaces for use with other graphics libraries, such as OpenGL|ES and OpenVG., <https://www.khronos.org/egl/>
+   Required to build KWin with EGL support
+ * epoxy (required version >= 1.3), libepoxy, <https://github.com/anholt/libepoxy>
+   OpenGL dispatch library
+ * Wayland (required version >= 1.24), C library implementation of the Wayland protocol: a protocol for a compositor to talk to its clients, <https://wayland.freedesktop.org/>
+   Required for building KWin with Wayland support
+ * WaylandProtocols (required version >= 1.45), Specifications of extended Wayland protocols, <https://gitlab.freedesktop.org/wayland/wayland-protocols/>
+   Collection of Wayland protocols that add functionality not available in the Wayland core protocol
+ * PlasmaWaylandProtocols (required version >= 1.18.0), <https://invent.kde.org/libraries/plasma-wayland-protocols/>
+   Collection of Plasma-specific Wayland protocols
+ * XKB (required version >= 0.7.0), XKB API common to servers and clients, <https://xkbcommon.org>
+   Required for building KWin with Wayland support
+ * Canberra, Event sound library, <https://0pointer.de/lennart/projects/libcanberra>
+ * XCB (required version >= 1.10), X protocol C-language Binding, <https://xcb.freedesktop.org/>
+ * X11, X11 libraries, <https://www.x.org>
+ * Libinput (required version >= 1.28), Library to handle input devices in Wayland compositors and to provide a generic X.Org input driver., <http://www.freedesktop.org/wiki/Software/libinput/>
+   Required for input handling on Wayland.
+ * UDev, Linux device library., <https://www.freedesktop.org/wiki/Software/systemd/>
+   Required for input handling on Wayland.
+ * Libdrm (required version >= 2.4.118), Userspace interface to kernel DRM services, <https://wiki.freedesktop.org/dri/>
+   Required for drm output on Wayland.
+ * gbm, Mesa gbm library, <https://www.mesa3d.org>
+   Required for egl output of drm backend.
+ * lcms2, Small-footprint color management engine, <http://www.littlecms.com>
+   Required for the color management system
+ * Freetype, A font rendering engine, <https://www.freetype.org>
+   Needed for KWin's QPA plugin.
+ * Fontconfig
+   Needed for KWin's QPA plugin.
+ * Qt6DBus
+ * KGlobalAccelD
+ * KF6Notifications (required version >= 6.17.0)
+ * KF6 (required version >= 6.17.0)
+ * KScreenLocker
+   For screenlocker integration in kwin_wayland
+ * WaylandScanner, Executable that converts XML protocol files to C code, <https://wayland.freedesktop.org/>
+ * Qt6
+ * Qt6Widgets (required version >= 6.9.0)
+
+-- The following RUNTIME packages have not been found:
+
+ * Aurorae (required version >= 6.4.4)
+   Provides support for decorations downloaded from the internet
+
+-- Configuring done (1.9s)
+-- Generating done (1.3s)

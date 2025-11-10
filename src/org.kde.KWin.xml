@@ -41,6 +41,13 @@
         <annotation name="org.freedesktop.DBus.Method.NoReply" value="true"/>
         <arg name="showing" type="b" direction="in"/>
     </method>
+    <method name="peekWindow">
+        <annotation name="org.freedesktop.DBus.Method.NoReply" value="true"/>
+        <arg name="uuid" type="s" direction="in"/>
+    </method>
+    <method name="endPeek">
+        <annotation name="org.freedesktop.DBus.Method.NoReply" value="true"/>
+    </method>
     <signal name="showingDesktopChanged">
         <arg name="showing" type="b" direction="out"/>
     </signal>

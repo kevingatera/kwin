@@ -209,6 +209,7 @@ target_sources(kwin PRIVATE
     waylandshellintegration.cpp
     waylandwindow.cpp
     window.cpp
+    peekcontroller.cpp
     workspace.cpp
     xdgactivationv1.cpp
     xdgshellintegration.cpp
